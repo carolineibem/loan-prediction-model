@@ -1,0 +1,21 @@
+loan_id,gender,married_status,education,self_employed,applicant_income,coapplicant_income,loan_amount,loan_amount_term,credit_history,property_area,loan_status
+1001,1,1,Graduate,1,5849,0,146,360,1,1,1
+1002,0,0,Graduate,0,4583,1508,128,360,0,0,0
+1003,1,1,Graduate,1,3000,0,66,360,1,1,1
+1004,0,0,Not Graduate,0,2583,2583,120,360,0,0,0
+1005,1,1,Graduate,1,6000,0,141,360,1,1,1
+1006,1,1,Graduate,1,5849,0,146,360,1,1,1
+1007,0,0,Graduate,0,4583,1508,128,360,0,0,0
+1008,1,1,Graduate,1,3000,0,66,360,1,1,1
+1009,0,0,Not Graduate,0,2583,2583,120,360,0,0,0
+1010,1,1,Graduate,1,6000,0,141,360,1,1,1
+1011,1,1,Graduate,1,5849,0,146,360,1,1,1
+1012,0,0,Graduate,0,4583,1508,128,360,0,0,0
+1013,1,1,Graduate,1,3000,0,66,360,1,1,1
+1014,0,0,Not Graduate,0,2583,2583,120,360,0,0,0
+1015,1,1,Graduate,1,6000,0,141,360,1,1,1
+1016,1,1,Graduate,1,5849,0,146,360,1,1,1
+1017,0,0,Graduate,0,4583,1508,128,360,0,0,0
+1018,1,1,Graduate,1,3000,0,66,360,1,1,1
+1019,0,0,Not Graduate,0,2583,2583,120,360,0,0,0
+1020,1,1,Graduate,1,6000,0,141,360,1,1,1
